@@ -1,0 +1,83 @@
+:root {
+  --bg-dark: #0f1115;
+  --card-bg: #181b20;
+  --input-bg: #22262e;
+  --border-color: #2f3540;
+  --accent-color: #ff6b35; /* لون برتقالي عصري مناسب لمواقع الأكل */
+  --accent-hover: #e85a25;
+}
+
+body {
+  background-color: var(--bg-dark);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.login-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color) !important;
+}
+
+.text-accent {
+  color: var(--accent-color) !important;
+}
+
+/* Social Buttons */
+.btn-social {
+  background-color: var(--input-bg);
+  color: #ffffff;
+  border: 1px solid var(--border-color);
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+.btn-social:hover {
+  background-color: #2a2f3a;
+  color: #ffffff;
+  border-color: #454d5e;
+  transform: translateY(-1px);
+}
+
+/* Divider */
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid var(--border-color);
+}
+
+/* Custom Inputs */
+.custom-input-icon {
+  background-color: var(--input-bg);
+  border: 1px solid var(--border-color);
+  color: #8a94a6;
+}
+
+.custom-input {
+  background-color: var(--input-bg);
+  border: 1px solid var(--border-color);
+  color: #ffffff;
+}
+
+.custom-input:focus {
+  background-color: var(--input-bg);
+  color: #ffffff;
+  border-color: var(--accent-color);
+  box-shadow: none;
+}
+
+.custom-input::placeholder {
+  color: #6c757d;
+}
+
+/* Primary Submit Button */
+.btn-primary-custom {
+  background-color: var(--accent-color);
+  border: none;
+  color: #ffffff;
+  transition: background-color 0.25s ease;
+}
+
+.btn-primary-custom:hover {
+  background-color: var(--accent-hover);
+  color: #ffffff;
+}
